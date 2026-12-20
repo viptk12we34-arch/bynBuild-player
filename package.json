@@ -1,0 +1,13 @@
+{
+  "name": "spiderman-custom-app",
+  "version": "1.0.0",
+  "description": "Custom Spider-Man themed personal app with password lock, notes, screen recorder, and custom apps folder",
+  "scripts": {
+    "build": "mkdir -p www && cp index.html manifest.json www/"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}

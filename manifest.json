@@ -1,0 +1,10 @@
+{
+  "name": "تطبيق سبايدرمان المخصص",
+  "short_name": "مساحتي",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#dc2626",
+  "orientation": "portrait",
+  "icons": []
+}

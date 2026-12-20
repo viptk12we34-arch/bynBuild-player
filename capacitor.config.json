@@ -1,0 +1,6 @@
+{
+  "appId": "com.custom.spidermanapp",
+  "appName": "مساحتي الخاصة",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
